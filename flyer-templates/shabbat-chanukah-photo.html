@@ -1,0 +1,59 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8"><style>
+@font-face{font-family:FR;font-weight:900;src:url(node_modules/@fontsource/frank-ruhl-libre/files/frank-ruhl-libre-hebrew-900-normal.woff2)}
+@font-face{font-family:FR;font-weight:900;src:url(node_modules/@fontsource/frank-ruhl-libre/files/frank-ruhl-libre-latin-900-normal.woff2);unicode-range:U+0000-00FF}
+@font-face{font-family:FR;font-weight:700;src:url(node_modules/@fontsource/frank-ruhl-libre/files/frank-ruhl-libre-hebrew-700-normal.woff2)}
+@font-face{font-family:FR;font-weight:700;src:url(node_modules/@fontsource/frank-ruhl-libre/files/frank-ruhl-libre-latin-700-normal.woff2);unicode-range:U+0000-00FF}
+@font-face{font-family:HB;font-weight:700;src:url(node_modules/@fontsource/heebo/files/heebo-hebrew-700-normal.woff2)}
+@font-face{font-family:HB;font-weight:500;src:url(node_modules/@fontsource/heebo/files/heebo-hebrew-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1024px;height:1536px;position:relative;overflow:hidden;font-family:FR;color:#fff;background:#000 url(bg.png) 0 0/1024px 1536px}
+.abs{position:absolute}
+.vig{inset:0;background:radial-gradient(ellipse 70% 55% at 50% 58%,rgba(0,0,0,0) 0%,rgba(10,6,0,.35) 100%)}
+.panel{left:84px;right:84px;top:312px;height:1060px;border-radius:28px;background:radial-gradient(ellipse 80% 45% at 50% 38%,#24356f 0%,#14224f 55%,#0e1a40 100%);
+ border:1.5px solid rgba(230,196,120,.85);box-shadow:inset 0 0 0 6px rgba(10,18,48,.4),inset 0 0 0 7.5px rgba(230,196,120,.35),0 30px 70px rgba(0,0,0,.65)}
+.glow{left:212px;top:500px;width:600px;height:420px;background:radial-gradient(ellipse 50% 50% at 50% 45%,rgba(255,190,100,.42),transparent 70%)}
+.c{left:84px;right:84px;text-align:center}
+.foil{background:linear-gradient(175deg,#fff6d8 0%,#f7d98a 22%,#c9922f 48%,#f4d27a 62%,#a8711f 82%,#f1d48c 100%);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 2px 3px rgba(0,0,0,.6))}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:HB;font-weight:700;font-size:23px;letter-spacing:1px;color:#f3dfa8;border:1px solid rgba(230,196,120,.7);padding:5px 20px;border-radius:30px;margin:0 6px;background:rgba(230,196,120,.08)}
+.cols{left:118px;right:118px;top:970px;display:flex;gap:26px}
+.col{flex:1}
+.ch{font-family:FR;font-weight:900;font-size:32px;color:#e9c97a;text-align:center;padding-bottom:10px;margin-bottom:6px;border-bottom:1.5px solid rgba(230,196,120,.55)}
+.row{display:flex;align-items:baseline;height:52px;font-size:29px;font-weight:700;padding:0 8px}
+.row .n{white-space:nowrap}
+.row small{font-family:HB;font-weight:500;font-size:18px;color:#e9c97a;margin-right:6px}
+.row .dots{flex:1;border-bottom:2px dotted rgba(230,196,120,.55);margin:0 10px;transform:translateY(-7px)}
+.row .t{font-weight:900;direction:ltr;color:#fff}
+.row.hl{background:linear-gradient(90deg,rgba(230,190,100,0),rgba(230,190,100,.22),rgba(230,190,100,0));border-radius:10px}
+.row.hl .t{color:#ffd98a}
+.photo{left:118px;top:690px;width:150px;height:150px;border-radius:50%;background:url(cand_src.png) -272px -612px;box-shadow:0 0 0 2px rgba(230,196,120,.8),0 10px 24px rgba(0,0,0,.5)}
+</style></head><body>
+<svg width="0" height="0" class="abs"><defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a4e12"/><stop offset=".22" stop-color="#f6d98e"/><stop offset=".45" stop-color="#b8822a"/><stop offset=".7" stop-color="#fbe7aa"/><stop offset="1" stop-color="#7a4e12"/></linearGradient>
+ <linearGradient id="goldr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe3a0"/><stop offset=".5" stop-color="#c8902e"/><stop offset="1" stop-color="#8a5a16"/></linearGradient>
+ <linearGradient id="wax" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8d4ce"/><stop offset=".4" stop-color="#fffefa"/><stop offset="1" stop-color="#cfc8bc"/></linearGradient>
+ <radialGradient id="flame" cx=".5" cy=".75" r=".7"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#fff2a8"/><stop offset=".6" stop-color="#ffab34"/><stop offset="1" stop-color="#ff6a10" stop-opacity="0"/></radialGradient>
+ <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd58a" stop-opacity=".85"/><stop offset=".35" stop-color="#ffb24a" stop-opacity=".3"/><stop offset="1" stop-color="#ff9a30" stop-opacity="0"/></radialGradient>
+ <filter id="fb"><feGaussianBlur stdDeviation=".9"/></filter>
+</defs></svg>
+<div class="abs vig"></div>
+<div class="abs panel"></div>
+<div class="abs glow"></div>
+<div class="abs c" style="top:350px"><span class="tag">✦ שבת חנוכה</span><span class="tag">שבת מברכים ✦</span></div>
+<div class="abs c" style="top:410px;font-weight:700;font-size:30px;color:#e9dcc0;letter-spacing:3px">זמני התפילות לשבת פרשת</div>
+<div class="abs c foil" style="top:446px;font-weight:900;font-size:104px;line-height:1.05">וַיֵּשֶׁב</div>
+<div class="abs" style="left:192px;top:556px"><svg width="640" height="340" viewBox="0 0 752 400"><path d="M70 150 Q70 287.70000000000005 376 293.70000000000005" fill="none" stroke="url(#goldr)" stroke-width="8" stroke-linecap="round"/><path d="M142 150 Q142 255.3 376 261.3" fill="none" stroke="url(#goldr)" stroke-width="8" stroke-linecap="round"/><path d="M214 150 Q214 222.9 376 228.9" fill="none" stroke="url(#goldr)" stroke-width="8" stroke-linecap="round"/><path d="M286 150 Q286 190.5 376 196.5" fill="none" stroke="url(#goldr)" stroke-width="8" stroke-linecap="round"/><path d="M430 150 Q430 174.3 376 180.3" fill="none" stroke="url(#goldr)" stroke-width="8" stroke-linecap="round"/><path d="M502 150 Q502 206.7 376 212.7" fill="none" stroke="url(#goldr)" stroke-width="8" stroke-linecap="round"/><path d="M574 150 Q574 239.10000000000002 376 245.10000000000002" fill="none" stroke="url(#goldr)" stroke-width="8" stroke-linecap="round"/><path d="M646 150 Q646 271.5 376 277.5" fill="none" stroke="url(#goldr)" stroke-width="8" stroke-linecap="round"/>
+<path d="M44 150 H708" stroke="url(#gold)" stroke-width="11" stroke-linecap="round"/>
+<rect x="367" y="112" width="18" height="226" fill="url(#gold)"/>
+<ellipse cx="376" cy="230" rx="16" ry="7" fill="url(#gold)"/><ellipse cx="376" cy="290" rx="16" ry="7" fill="url(#gold)"/>
+<path d="M306 366 Q376 320 446 366 L458 382 H294Z" fill="url(#gold)"/><rect x="276" y="380" width="200" height="16" rx="8" fill="url(#gold)"/>
+<ellipse cx="376" cy="398" rx="150" ry="6" fill="#000" opacity=".35"/><rect x="63" y="92" width="14" height="58" rx="2.5" fill="url(#wax)"/><rect x="55" y="148" width="30" height="8" rx="3" fill="url(#gold)"/><path d="M70 92 V85" stroke="#3a2a14" stroke-width="2.2" stroke-linecap="round"/><rect x="135" y="92" width="14" height="58" rx="2.5" fill="url(#wax)"/><rect x="127" y="148" width="30" height="8" rx="3" fill="url(#gold)"/><path d="M142 92 V85" stroke="#3a2a14" stroke-width="2.2" stroke-linecap="round"/><rect x="207" y="92" width="14" height="58" rx="2.5" fill="url(#wax)"/><rect x="199" y="148" width="30" height="8" rx="3" fill="url(#gold)"/><path d="M214 92 V85" stroke="#3a2a14" stroke-width="2.2" stroke-linecap="round"/><rect x="279" y="92" width="14" height="58" rx="2.5" fill="url(#wax)"/><rect x="271" y="148" width="30" height="8" rx="3" fill="url(#gold)"/><path d="M286 92 V85" stroke="#3a2a14" stroke-width="2.2" stroke-linecap="round"/><rect x="423" y="92" width="14" height="58" rx="2.5" fill="url(#wax)"/><rect x="415" y="148" width="30" height="8" rx="3" fill="url(#gold)"/><path d="M430 92 V85" stroke="#3a2a14" stroke-width="2.2" stroke-linecap="round"/><rect x="495" y="92" width="14" height="58" rx="2.5" fill="url(#wax)"/><rect x="487" y="148" width="30" height="8" rx="3" fill="url(#gold)"/><path d="M502 92 V85" stroke="#3a2a14" stroke-width="2.2" stroke-linecap="round"/><rect x="567" y="92" width="14" height="58" rx="2.5" fill="url(#wax)"/><rect x="559" y="148" width="30" height="8" rx="3" fill="url(#gold)"/><path d="M574 92 V85" stroke="#3a2a14" stroke-width="2.2" stroke-linecap="round"/><rect x="639" y="92" width="14" height="58" rx="2.5" fill="url(#wax)"/><rect x="631" y="148" width="30" height="8" rx="3" fill="url(#gold)"/><circle cx="646" cy="74" r="44" fill="url(#halo)"/><path d="M646 54 C653 66 656 75 655 82 C654 88 650 91 646 91 C642 91 638 88 637 82 C636 75 639 66 646 54Z" fill="url(#flame)" filter="url(#fb)"/><path d="M646 70 C649 77 649 84 646 87 C643 84 643 77 646 70Z" fill="#fff"/><path d="M646 88 V94" stroke="#2a1a0a" stroke-width="2"/><rect x="369" y="50" width="14" height="58" rx="2.5" fill="url(#wax)"/><rect x="361" y="106" width="30" height="8" rx="3" fill="url(#gold)"/><circle cx="376" cy="32" r="44" fill="url(#halo)"/><path d="M376 12 C383 24 386 33 385 40 C384 46 380 49 376 49 C372 49 368 46 367 40 C366 33 369 24 376 12Z" fill="url(#flame)" filter="url(#fb)"/><path d="M376 28 C379 35 379 42 376 45 C373 42 373 35 376 28Z" fill="#fff"/><path d="M376 46 V52" stroke="#2a1a0a" stroke-width="2"/></svg></div>
+<div class="abs c" style="top:910px;font-weight:700;font-size:28px;color:#f3dfa8">״בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה״</div>
+<div class="abs cols">
+ <div class="col"><div class="ch">ערב שבת קודש</div>
+  <div class="row"><span class="n">מנחה מוקדמת</span><span class="dots"></span><span class="t">12:40</span></div><div class="row hl"><span class="n">הדלקת נר חנוכה</span><span class="dots"></span><span class="t">15:50</span></div><div class="row hl"><span class="n">הדלקת נרות שבת</span><span class="dots"></span><span class="t">16:03</span></div><div class="row"><span class="n">מנחה ערב שבת</span><span class="dots"></span><span class="t">16:10</span></div></div>
+ <div class="col"><div class="ch">שבת קודש</div>
+  <div class="row"><span class="n">שחרית<small>(הודו)</small></span><span class="dots"></span><span class="t">8:00</span></div><div class="row"><span class="n">מנחה</span><span class="dots"></span><span class="t">15:50</span></div><div class="row"><span class="n">ערבית מוצש״ק</span><span class="dots"></span><span class="t">17:05</span></div><div class="row hl"><span class="n">צאת השבת</span><span class="dots"></span><span class="t">17:13</span></div></div>
+</div>
+<div class="abs c" style="top:1262px"><div class="foil" style="font-weight:900;font-size:52px;line-height:1">שבת שלום וחנוכה שמח</div>
+<div style="font-weight:700;font-size:22px;color:#e9dcc0;margin-top:12px">בברכה, רב בית הכנסת והגבאים</div></div>
+</body></html>
